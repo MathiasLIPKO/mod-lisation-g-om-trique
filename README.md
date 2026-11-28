@@ -1,1 +1,1 @@
-# mod-lisation-g-om-trique
+# modélisation-géométrique
