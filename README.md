@@ -1,3 +1,4 @@
 # modélisation-géométrique
 
-Pour le moment, seul l'exercice 1 du TP 1 est réalisé avec l'aide d'une IA
+Seul le fichier script est présent car je ne peux pas glisser déposer un projet unity entier.
+Le code à été fait avec l'assistance de Claude.
